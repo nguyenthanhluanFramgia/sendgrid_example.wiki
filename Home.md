@@ -11,20 +11,20 @@ Mức giá mà SendGrid đưa ra không quá cao và cũng không quá thấp: 9
 1. Đăng ký tài khoản 
   [https://app.sendgrid.com](https://app.sendgrid.com)
 2. Cài đặt trong Rails
-* tạo action mailer
+  * tạo action mailer
 
-    rails generate mailer UserNotifier
+      rails generate mailer UserNotifier
 
-* config trong file config/environment.rb
+  * config trong file config/environment.rb
 
-ActionMailer::Base.smtp_settings = {
-  :user_name => 'your_sendgrid_username',
-  :password => 'your_sendgrid_password',
-  :domain => 'yourdomain.com',
-  :address => 'smtp.sendgrid.net',
-  :port => 587,
-  :authentication => :plain,
-  :enable_starttls_auto => true
-}
+    ActionMailer::Base.smtp_settings = {
+      :user_name => 'your_sendgrid_username',
+      :password => 'your_sendgrid_password',
+      :domain => 'yourdomain.com',
+      :address => 'smtp.sendgrid.net',
+      :port => 587,
+      :authentication => :plain,
+      :enable_starttls_auto => true
+    }
 
 

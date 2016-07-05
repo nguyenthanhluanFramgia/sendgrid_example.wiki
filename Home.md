@@ -13,7 +13,7 @@ Mức giá mà SendGrid đưa ra không quá cao và cũng không quá thấp: 9
 2. Cài đặt trong Rails
   * tạo action mailer
 
-      rails generate mailer UserNotifier
+>       rails generate mailer UserNotifier
 
   * config trong file config/environment.rb
 

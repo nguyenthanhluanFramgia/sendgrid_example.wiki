@@ -17,14 +17,14 @@ Mức giá mà SendGrid đưa ra không quá cao và cũng không quá thấp: 9
 
   * config trong file config/environment.rb
 
-    ActionMailer::Base.smtp_settings = {
-      :user_name => 'your_sendgrid_username',
-      :password => 'your_sendgrid_password',
-      :domain => 'yourdomain.com',
-      :address => 'smtp.sendgrid.net',
-      :port => 587,
-      :authentication => :plain,
-      :enable_starttls_auto => true
-    }
+>     ActionMailer::Base.smtp_settings = {
+>       :user_name => 'your_sendgrid_username',
+>       :password => 'your_sendgrid_password',
+>       :domain => 'yourdomain.com',
+>       :address => 'smtp.sendgrid.net',
+>       :port => 587,
+>       :authentication => :plain,
+>       :enable_starttls_auto => true
+>     }
 
 
